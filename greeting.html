@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2027!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="celebration-page" data-page="celebration">
+
+    <div class="fireworks" id="fireworks"></div>
+
+    <main class="celebration-container">
+
+        <h2 class="recipient-name" id="displayName">
+            A Special Person
+        </h2>
+
+        <h3 class="advance-text">
+            Wishing You In Advance
+        </h3>
+
+        <div class="countdown-container">
+
+            <p>Countdown to 2027</p>
+
+            <div class="countdown" id="countdown">
+                Loading...
+            </div>
+
+        </div>
+
+        <h1 class="happy-text">
+            HAPPY
+            <span>NEW</span>
+            YEAR
+        </h1>
+
+        <h2 class="year-text">
+            2027
+        </h2>
+
+        <div class="message-card">
+
+            <h2>🎁 Happy New Year!</h2>
+
+            <p id="displayMessage">
+                May this New Year bring you happiness,
+                peace, good health and success.
+            </p>
+
+        </div>
+
+        <div class="celebration-icons">
+            🎉 🎈 🥂 🎊 🎆
+        </div>
+
+        <button id="musicButton" class="main-button">
+            🔊 Play Music
+        </button>
+
+        <button id="shareButton" class="share-button">
+            Share This Greeting
+        </button>
+        
+
+<!-- Social Media Sharing Panel -->
+<div id="shareModal" class="share-modal">
+    <div class="share-content">
+
+        <button id="closeShare" class="close-share">&times;</button>
+
+        <h2>Share the Celebration!</h2>
+        <p>Spread the New Year wishes with friends and family.</p>
+
+        <div class="social-grid">
+
+            <button class="social-option whatsapp" data-share="whatsapp">
+                <span>🟢</span>
+                WhatsApp
+            </button>
+
+            <button class="social-option facebook" data-share="facebook">
+                <span>🔵</span>
+                Facebook
+            </button>
+
+            <button class="social-option telegram" data-share="telegram">
+                <span>✈️</span>
+                Telegram
+            </button>
+
+            <button class="social-option twitter" data-share="twitter">
+                <span>𝕏</span>
+                X / Twitter
+            </button>
+
+            <button class="social-option linkedin" data-share="linkedin">
+                <span>💼</span>
+                LinkedIn
+            </button>
+
+            <button class="social-option email" data-share="email">
+                <span>✉️</span>
+                Email
+            </button>
+
+            <button class="social-option instagram" data-share="instagram">
+                <span>📸</span>
+                Instagram
+            </button>
+
+            <button class="social-option copy" data-share="copy">
+                <span>📋</span>
+                Copy Link
+            </button>
+
+        </div>
+
+        <button id="moreShareOptions" class="more-share">
+            More Apps (OneNote and others)
+        </button>
+
+    </div>
+</div>
+
+
+        <button id="createAnother" class="secondary-button">
+            Create Another Greeting
+        </button>
+
+    </main>
+
+  <audio id="fireworksAudio" loop preload="auto">
+    <source src="assets/new-year-music.wav" type="audio/wav">
+</audio>
+
+<canvas id="fireworksCanvas"></canvas>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

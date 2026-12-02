@@ -1,0 +1,474 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    color: white;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+}
+
+/* SHARED BUTTON */
+
+.main-button,
+.share-button,
+.secondary-button {
+    padding: 15px 25px;
+    border-radius: 30px;
+    margin: 12px 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button {
+    background: linear-gradient(45deg, #ffbd00, #ff5722);
+    color: white;
+    box-shadow: 0 5px 20px #ff9800;
+}
+
+.main-button:hover {
+    transform: scale(1.07);
+}
+
+.share-button {
+    background: #087e39;
+    color: white;
+}
+
+.secondary-button {
+    background: #444;
+    color: white;
+}
+
+/* PAGE 1: GIFT BOX */
+
+.gift-page {
+    background:
+        radial-gradient(circle, #482c68, #100d22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.gift-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.gift-heading {
+    font-size: 32px;
+    color: #ffdb69;
+    margin-bottom: 15px;
+}
+
+.gift-description {
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.gift-stage {
+    display: flex;
+    justify-content: center;
+    padding: 35px 0;
+}
+
+.gift-box {
+    position: relative;
+    font-size: 120px;
+    cursor: pointer;
+    animation: giftShake 2s infinite;
+}
+
+.gift-body {
+    position: relative;
+}
+
+.gift-ribbon {
+    position: absolute;
+    background: #e60026;
+    width: 20px;
+    height: 100px;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.gift-lid {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 45px;
+    z-index: 2;
+}
+
+.touch-message {
+    margin-bottom: 20px;
+    color: #ffdb69;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes giftShake {
+    0%, 100% { transform: rotate(0); }
+    25% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+}
+
+@keyframes pulse {
+    50% { opacity: 0.5; }
+}
+
+/* PAGE 2: PERSONALIZATION */
+
+.personalize-page {
+    background: linear-gradient(135deg, #24113e, #101b42);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.personalize-container {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.personalize-container h1 {
+    text-align: center;
+    color: #ffdc69;
+    margin-bottom: 15px;
+}
+
+.personalize-container p {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.personalize-container label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+.personalize-container input,
+.personalize-container textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.personalize-container textarea {
+    resize: vertical;
+}
+
+.personalize-container button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* PAGE 3: CELEBRATION */
+
+.celebration-page {
+    background: radial-gradient(circle, #241047, #050510);
+    text-align: center;
+    padding: 30px 15px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.celebration-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+}
+
+.recipient-name {
+    color: #54d8ff;
+    font-size: clamp(25px, 6vw, 42px);
+    margin: 15px 0;
+    text-shadow: 0 0 15px #00bfff;
+    animation: glow 2s infinite alternate;
+}
+
+.advance-text {
+    color: #ff4444;
+    font-size: clamp(23px, 5vw, 35px);
+    margin: 20px 0;
+    animation: pulse 1.5s infinite;
+}
+
+.countdown-container {
+    margin: 25px 0;
+}
+
+.countdown {
+    color: #66ff66;
+    font-size: clamp(18px, 4vw, 28px);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.happy-text {
+    font-size: clamp(48px, 13vw, 100px);
+    font-weight: 900;
+    line-height: 1.1;
+    color: #ffdc32;
+    text-shadow: 3px 5px 10px #ff4400;
+    animation: zoomIn 2s infinite alternate;
+}
+
+.happy-text span {
+    display: block;
+    color: #28e8a5;
+}
+
+.year-text {
+    font-size: clamp(70px, 18vw, 140px);
+    letter-spacing: 8px;
+    margin: 20px 0;
+    background: linear-gradient(
+        90deg,
+        #3978ff,
+        #ffff00,
+        #ff5722,
+        #d946ef
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.message-card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 25px 0;
+    line-height: 1.8;
+}
+
+.message-card h2 {
+    color: #ffcc48;
+    margin-bottom: 12px;
+}
+
+.celebration-icons {
+    font-size: 35px;
+    margin: 25px 0;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #00bfff; }
+    to { text-shadow: 0 0 25px #00bfff; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.95); }
+    to { transform: scale(1.05); }
+}
+
+/* FIREWORKS AND CONFETTI */
+
+.fireworks {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.confetti {
+    position: absolute;
+    top: -20px;
+    width: 9px;
+    height: 14px;
+    border-radius: 2px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+    .gift-heading {
+        font-size: 26px;
+    }
+
+    .gift-box {
+        font-size: 100px;
+    }
+
+    .personalize-container {
+        padding: 22px;
+    }
+
+    .celebration-page {
+        padding: 20px 10px;
+    }
+}
+
+/* Fireworks background */
+#fireworksCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Keep greeting content above the fireworks */
+.celebration-page {
+    position: relative;
+    isolation: isolate;
+}
+
+.celebration-page > *:not(#fireworksCanvas) {
+    position: relative;
+    z-index: 1;
+}
+
+/* Dark background so the fireworks are visible */
+.celebration-page {
+    background: radial-gradient(circle, #251052, #090018);
+    overflow-x: hidden;
+}
+
+
+/* SOCIAL MEDIA SHARE PANEL */
+
+.share-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.share-modal.active {
+    display: flex;
+}
+
+.share-content {
+    position: relative;
+    background: white;
+    color: #222;
+    width: 100%;
+    max-width: 430px;
+    padding: 30px 22px;
+    border-radius: 20px;
+    text-align: center;
+    animation: sharePop 0.3s ease;
+}
+
+@keyframes sharePop {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close-share {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.share-content h2 {
+    margin-bottom: 8px;
+    color: #6a1b9a;
+}
+
+.share-content p {
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.social-option {
+    border: none;
+    padding: 14px 8px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    background: #f1f1f1;
+    color: #222;
+    transition: transform 0.2s;
+}
+
+.social-option:hover {
+    transform: translateY(-3px);
+}
+
+.social-option span {
+    display: block;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.whatsapp { background: #dcfce7; }
+.facebook { background: #dbeafe; }
+.telegram { background: #e0f2fe; }
+.twitter { background: #e5e7eb; }
+.linkedin { background: #dbeafe; }
+.email { background: #f3e8ff; }
+.instagram { background: #fce7f3; }
+.copy { background: #fef3c7; }
+
+.more-share {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #6a1b9a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
